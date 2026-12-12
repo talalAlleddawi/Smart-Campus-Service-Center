@@ -5,7 +5,7 @@ A console-based Java application that simulates a university service desk. Stude
 ![Java](https://img.shields.io/badge/Java-8%2B-orange?logo=openjdk&logoColor=white)
 ![Type](https://img.shields.io/badge/Type-Console%20App-blue)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-Queue%20%7C%20Priority%20Queue%20%7C%20Deque%20%7C%20Stack-green)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
+![License](https://img.shields.io/github/license/talalAlleddawi/Smart-Campus-Service-Center)
 
 ---
 
